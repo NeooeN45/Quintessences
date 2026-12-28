@@ -407,3 +407,7 @@ src/gsie_api/
   deux replicas, HAProxy, sentinelle readiness et preuves de bascule
 - [Workflow HA Linux TLS](docs/HA_LINUX_CI_TLS_2026-08-11.md) — campagne Ubuntu
   automatisée, certificat vérifié et limites encore ouvertes
+
+## Licence
+
+L’API GSIE est sous AGPL-3.0-or-later pour les éléments couverts par la [licence du composant](LICENSE).
