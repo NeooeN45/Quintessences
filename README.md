@@ -12,7 +12,7 @@ modulaire, traçable et explicable, conçu pour la forêt, le feu, l'eau,
 la végétation, la faune, le climat et les territoires.
 
 [![Phase](https://img.shields.io/badge/phase-4%20Implémentation-blue?style=for-the-badge)](ROADMAP.md)
-[![Licence](https://img.shields.io/badge/licence-propriétaire-red?style=for-the-badge)](LICENSE)
+[![Licences](https://img.shields.io/badge/licences-par_composant-blue?style=for-the-badge)](LICENSING.md)
 [![Moteurs](https://img.shields.io/badge/moteurs-14%20implémentés-orange?style=for-the-badge)](GSIE/ENGINES/)
 [![Métamodèle](https://img.shields.io/badge/métamodèle-v6.2%20%C2%B7%2073%20types-purple?style=for-the-badge)](GSIE/ARCHITECTURE/ECOSYSTEM_METAMODEL.md)
 [![CI](https://github.com/NeooeN45/Quintessences/actions/workflows/ci.yml/badge.svg)](https://github.com/NeooeN45/Quintessences/actions/workflows/ci.yml)
@@ -613,14 +613,14 @@ Voir `GSIE/DOCUMENTATION/CONTRIBUTING_GUIDE.md` pour le guide complet.
 
 ## Licence
 
-**Licence propriétaire — All Rights Reserved.**
+Le dépôt applique une [licence propriétaire par défaut](LICENSE). Les
+composants couverts par des licences spécifiques sont l’[API GSIE](GSIE/API/LICENSE)
+et le [moteur Evidence Rust et ses bindings Python](GSIE/ENGINES/EVIDENCE_ENGINE/rust/LICENSE)
+sous AGPL-3.0-or-later, ainsi que le [SDK Python](GSIE/SDK/python/LICENSE)
+sous MIT.
 
-Copyright (c) 2026 Camille Perraudeau — Quintessences / GSIE.
-
-Le code source est public pour transparence et évaluation. Toute
-utilisation commerciale nécessite une licence séparée.
-
-Voir `LICENSE` pour le texte complet.
+La [carte des licences](LICENSING.md) précise les périmètres, les conditions
+des composants tiers et les modalités des offres hébergées ou commerciales.
 
 ---
 

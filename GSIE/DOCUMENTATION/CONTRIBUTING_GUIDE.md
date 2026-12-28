@@ -44,3 +44,11 @@ perdue.
 
 Entre « avancer vite » et « respecter la gouvernance », choisir **toujours** la
 gouvernance, et signaler le conflit plutôt que le contourner.
+
+## Droits sur les contributions
+
+Consulter la [carte des licences](../../LICENSING.md) avant de proposer un
+changement. Indiquer l’origine et les licences des éléments importés. Avant
+d’intégrer un apport externe destiné à une future licence alternative, formaliser
+les droits nécessaires avec son titulaire. Le guide de contribution ne constitue
+pas un acte de cession.

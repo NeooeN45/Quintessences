@@ -1,68 +1,62 @@
+Quintessences / GSIE — Licence propriétaire par défaut
 Copyright (c) 2026 Camille Perraudeau — Quintessences / GSIE
-All Rights Reserved.
 
-LICENSE PROPRIÉTAIRE — QUINTESSENCES
-PROPRIETARY LICENSE — QUINTESSENCES
-
-===========================================================================
 FRANÇAIS
-===========================================================================
 
-Aucune partie de ce dépôt (code, documentation, configurations, schémas,
-données ou tout autre contenu) ne peut être utilisée, copiée, modifiée,
-fusionnée, publiée, distribuée, sous-licenciée, vendue ou exploitée
-commercialement, en tout ou en partie, sans l'autorisation écrite
-préalable et explicite du détenteur des droits d'auteur.
+Ce texte s’applique aux éléments de cette version du dépôt sur lesquels
+Camille Perraudeau détient les droits nécessaires et pour lesquels aucune
+licence spécifique n’est indiquée. Tous les droits sur ces éléments sont réservés.
+La carte des composants et de leurs licences figure dans LICENSING.md.
 
-Le code source est publié publiquement à des fins de transparence,
-d'évaluation et de démonstration. Cette publication ne constitue en
-aucun cas une autorisation d'utilisation, de réutilisation, de
-modification ou de déploiement.
+Les dispositions proposées prennent effet pour les versions dont l’éditeur
+approuve expressément la diffusion sous ces conditions. La présence de cette
+proposition et des textes des composants sur une branche de revue ne confère
+aucun droit supplémentaire.
 
-Toute utilisation commerciale, y compris mais sans s'y limiter :
-  - intégration dans un produit ou service commercial ;
-  - offre d'un service basé sur ce code (SaaS, API, plateforme) ;
-  - redistribution ou revente sous quelque forme que ce soit ;
-  - modification ou création de travaux dérivés ;
-  nécessite une licence commerciale séparée.
+Les licences spécifiques des composants, les licences des éléments de tiers
+et leurs notices restent applicables à leurs périmètres respectifs. Les droits
+valablement accordés sur des versions antérieures restent régis par les licences
+applicables à ces versions.
 
-Pour toute demande de licence ou partenariat :
-  Contact : fondateur@gsie.fr
+La consultation et le fork dans le service GitHub relèvent des conditions de
+ce service pour les dépôts publics. Les dispositions légales impératives
+restent applicables. Pour les éléments soumis à la présente licence par défaut,
+les autres actes qui nécessitent une autorisation, notamment la reproduction,
+l’adaptation, la redistribution, la sous-licence ou le déploiement pour un tiers,
+requièrent l’accord écrit des titulaires des droits concernés.
 
-===========================================================================
+Les conditions d’une offre hébergée déterminent l’accès au service. Les
+autorisations d’intégration propriétaire, de redistribution ou de marque
+blanche qui relèvent des droits de l’éditeur doivent être définies par écrit.
+Les marques et logos restent soumis aux droits de leurs titulaires.
+Pour une demande de licence ou de partenariat : fondateur@gsie.fr.
+Le droit français s’applique, sous réserve des règles impératives applicables.
+
 ENGLISH
-===========================================================================
 
-No part of this repository (code, documentation, configurations,
-schemas, data or any other content) may be used, copied, modified,
-merged, published, distributed, sublicensed, sold or commercially
-exploited, in whole or in part, without the prior explicit written
-permission of the copyright holder.
+This default licence covers material in this revision of the repository
+for which Camille Perraudeau holds the relevant rights and which is not
+covered by a specific licence. All rights in such material are reserved.
+See LICENSING.md for the component and licence map.
 
-The source code is publicly available for transparency, evaluation and
-demonstration purposes only. This public availability does not
-constitute a license to use, reuse, modify or deploy the software.
+Proposed terms take effect for releases the publisher expressly approves for
+distribution on those terms. The inclusion of these proposed terms and the
+component licence texts on a review branch grants no additional rights.
 
-Any commercial use, including but not limited to:
-  - integration into a commercial product or service;
-  - offering a service based on this code (SaaS, API, platform);
-  - redistribution or resale in any form;
-  - modification or creation of derivative works;
-  requires a separate commercial license.
+Component licences, third-party terms and notices apply within their
+respective scopes. Rights validly granted on earlier revisions remain
+governed by the licences applicable to those revisions.
 
-For licensing or partnership inquiries:
-  Contact: fondateur@gsie.fr
+GitHub’s public repository terms govern viewing and forking within its
+service. Mandatory legal rights remain applicable. For the material
+covered by this default licence, other acts that require permission,
+including copying, modifying, redistributing, sublicensing or deploying
+for a third party, require written permission from the relevant
+rightsholders.
 
-===========================================================================
-
-This license will be reviewed and may transition to an open-source
-license or a commercial SaaS license at the sole discretion of the
-copyright holder.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
-DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
-THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+Hosted-service terms govern access to the service. Permissions granted by
+the publisher for proprietary integration, redistribution or white-labelling
+must be agreed in writing. Trademarks and logos remain subject to the rights
+of their respective owners. Licensing and partnership requests:
+fondateur@gsie.fr. French law applies subject to mandatory rules. The
+French version governs the interpretation of this default licence.

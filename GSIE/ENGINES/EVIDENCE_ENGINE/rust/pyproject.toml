@@ -7,7 +7,8 @@ name = "gsie-evidence"
 version = "0.1.0"
 description = "GSIE Evidence Engine — évaluation de la qualité scientifique (Rust + PyO3)"
 requires-python = ">=3.12"
-license = { text = "AGPL-3.0-or-later" }
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
 authors = [{ name = "Camille Perraudeau" }]
 
 [tool.maturin]

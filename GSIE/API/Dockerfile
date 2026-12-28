@@ -56,7 +56,7 @@ RUN rustup component add clippy && \
 # Build du moteur Rust (Evidence Engine)
 WORKDIR /build/gsie_evidence
 COPY GSIE/ENGINES/EVIDENCE_ENGINE/rust/pyproject.toml GSIE/ENGINES/EVIDENCE_ENGINE/rust/Cargo.toml ./
-COPY GSIE/ENGINES/EVIDENCE_ENGINE/rust/Cargo.lock ./
+COPY GSIE/ENGINES/EVIDENCE_ENGINE/rust/Cargo.lock GSIE/ENGINES/EVIDENCE_ENGINE/rust/LICENSE ./
 COPY GSIE/ENGINES/EVIDENCE_ENGINE/rust/src ./src
 RUN maturin build --release && \
     ls -la target/wheels
@@ -68,7 +68,7 @@ WORKDIR /build/api
 RUN pip install --no-cache-dir "uv==0.13.4"
 
 # Copie du projet API et installation des dépendances + wheel Rust
-COPY GSIE/API/pyproject.toml GSIE/API/uv.lock GSIE/API/README.md ./
+COPY GSIE/API/pyproject.toml GSIE/API/uv.lock GSIE/API/README.md GSIE/API/LICENSE ./
 COPY GSIE/API/gunicorn.conf.py ./
 COPY GSIE/API/src/ src/
 COPY GSIE/API/alembic/ alembic/
@@ -102,7 +102,7 @@ COPY --from=builder /usr/local/bin /usr/local/bin
 # qui ne sont pas nécessaires au service (dont quinn-proto).
 RUN rm -f /usr/local/bin/uv /usr/local/bin/uvx
 COPY --chown=gsie:gsie --from=builder /build/api/src/ ./src/
-COPY --chown=gsie:gsie --from=builder /build/api/pyproject.toml /build/api/gunicorn.conf.py ./
+COPY --chown=gsie:gsie --from=builder /build/api/pyproject.toml /build/api/gunicorn.conf.py /build/api/LICENSE ./
 # Alembic — migrations du schéma (opération explicite, jamais automatique)
 COPY --chown=gsie:gsie --from=builder /build/api/alembic/ ./alembic/
 COPY --chown=gsie:gsie --from=builder /build/api/alembic.ini ./

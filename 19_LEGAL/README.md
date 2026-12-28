@@ -23,3 +23,8 @@ conformité, conditions d'utilisation.
 
 - **08_DATASETS** : audit des licences de données
 - **18_FINANCING** : conformité du modèle économique
+
+## Licences des composants
+
+La [carte des licences de Quintessences et GSIE](../LICENSING.md) indique la
+licence de chaque composant et renvoie vers les textes applicables.

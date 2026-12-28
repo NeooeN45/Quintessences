@@ -48,3 +48,7 @@ asyncio.run(main())
 
 - `GSIE/API/` : l'API que ce SDK enveloppe
 - `GSIE/SDK/README.md` : charte du dossier SDK
+
+## Licence
+
+Le client SDK Python est sous [licence MIT](LICENSE) pour les éléments couverts par celle-ci.
